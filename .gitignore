@@ -1,0 +1,15 @@
+# build outputs
+obj/
+bin/
+*.o
+*.d
+
+# grading / gdb temporary files
+.gdb.in
+.qemu.out
+.gdb_history
+
+# editor / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
